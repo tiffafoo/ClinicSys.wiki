@@ -1,6 +1,5 @@
 Welcome to the ClinicSys wiki! Here you can find the logs of what was done.
-
-Date        |   Objectives                                
+                             
 -------------------------------------------------------------------------------
 2015-08-10	1. Correct javadocs		         
 		2. Add RamqTest	                       			
