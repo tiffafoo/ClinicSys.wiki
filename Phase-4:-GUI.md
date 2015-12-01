@@ -72,20 +72,22 @@ next visit to triage and when you ask for next visit to examine)
 
 2. The groupX.clinic.ui.TextController class:
   1. must have the following private member:
-private PatientVisitManager model;
+`private PatientVisitManager model;`
 • The Command enum is used to determine the user’s request:
+    ```
     private enum Command
     {
         PATIENT_INFO, NEW_PATIENT, NEW_VISIT, NEXT_TO_TRIAGE, CHANGE_PRIORITY,
         NEXT_TO_EXAMINE, STOP
     }
+    ```
   2. it must have the following constructor:
 public TextController(PatientVisitManager model)
   3. Notice that the controller will interact with a PatientVisitManager -> this is the
 Model (Clinic implements PatientVisitManager), but it is not Observable. In this
 case, the Controller is not observing the model, so we can program to the
 interface.
-  4. code a method public void run() which is the main loop of the application.
+  4. code a method `public void run()` which is the main loop of the application.
 This method will:
     1. create and display the text menu
     2. get the user input – you may need private methods to get all required user
