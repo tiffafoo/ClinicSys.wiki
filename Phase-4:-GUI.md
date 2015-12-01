@@ -139,44 +139,44 @@ run (page 6).
 1. In the groupX.clinic.UI package, create a GUIViewController class. First get the look and feel
 done. You can use WindowBuilder, or code directly, or a combination of both. If you use
 WindowBuilder, create your class by going to File – New – Other – WindowBuilder – Swing
-Designer – Jframe.
+Designer – Jframe.  
 
-2. Note that you should have a JPanel in the center section which will hold 2 JPanel: one for
+  1. Note that you should have a JPanel in the center section which will hold 2 JPanel: one for
 the radio buttons and select button, and one for the results (it will hold a textarea). (Hint:
 When you see JPanels under each other, it means the parent JPanel has a grid layout with
 the correct number of rows). The radio button and results JPanels are either visible or not,
-depending on the context -> this will be handled in the code in step 2 below.
+depending on the context -> this will be handled in the code in step 2 below.  
 
-3. Your GUI should look something like the following. Note that we have simplified the required
+  2. Your GUI should look something like the following. Note that we have simplified the required
 functionality to reflect a nurse/doctor’s station, not the registration desk. This view shows the
 JPanel that would be visible if the Prioritize Triage button was clicked. Note that Radio
-Buttons need to be added to a ButtonGroup to ensure only one is selected.
+Buttons need to be added to a ButtonGroup to ensure only one is selected.  
 
 Remember to add `this.setVisible(true);` as the last line in the constructor!!
 
 Also refer to the screenshots on page 8.
 
-2- Add View and Controller functionality.  
-  1- Delete the main method: we will create a separate application class to launch everything.  
-  2- make the GUIViewController implement Observer.  
-  3- change the GUIViewController constructor so that it gets a handle to a Clinic model, and
+2. Add View and Controller functionality.  
+  1. Delete the main method: we will create a separate application class to launch everything.  
+  2. make the GUIViewController implement Observer.  
+  3. change the GUIViewController constructor so that it gets a handle to a Clinic model, and
 add a private instance field to keep a reference to the model. Within the constructor, also
 add yourself to the model’s observer list. Finally, control which JPanels are visible.
-  4- you need to listen for each of the events when someone clicks on a button. Double-click
+  4. you need to listen for each of the events when someone clicks on a button. Double-click
 the buttons in the WindowBuilder design, or write your code directly. You can use
 anonymous inner classes or create new private inner classes that implement
 ActionListener to take care of each button event (your choice).  
-  5- Within the Next to Triage and Next to Examine actionPerformed methods, all you will do
+  5. Within the Next to Triage and Next to Examine actionPerformed methods, all you will do
 is invoke the appropriate model method  
-  6- Within the Prioritize Triage actionPerformed method, you will have to make the JPanel
+  6. Within the Prioritize Triage actionPerformed method, you will have to make the JPanel
 with radio buttons become visible  
-  7- Within the Priority Select button actionPerformed button, you need to check which radio
+  7. Within the Priority Select button actionPerformed button, you need to check which radio
 buttons is selected, and use this to invoke the changeTriageVisitPriority method on
 the model. Make sure that you hide the radio button JPanel once you are done  
-  8- Finally, within the update method, you will need to write results to the result JPanel’s
+  8. Finally, within the update method, you will need to write results to the result JPanel’s
 textarea. This JPanel and the TextArea need to be declared as instance variables so that
 they are accessible.  
-  9- You do NOT need to provide error messages if exceptions occur, but don’t crash! Catch
+  9. You do NOT need to provide error messages if exceptions occur, but don’t crash! Catch
 potential exceptions, but do nothing.  
 
 Add the following application:
