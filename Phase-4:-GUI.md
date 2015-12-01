@@ -1,3 +1,12 @@
+Part 0: Tiff (adding a thing)  
+Part 1: Hugo  
+Part 2.1: Drew & Sevan  
+Part 2.2: Tiff & Hugo  
+Part 2.3: Sevan  
+Part 3: Tiff & Drew  
+
+***
+
 #Part IV: GUI
 In this last phase, you will build a text user interface and a GUI for the clinic system. We will use
 the Model-View-Controller design pattern, so that the Model (which will be our Clinic class) can
